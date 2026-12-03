@@ -142,7 +142,9 @@ describes the consumer impact of the change:
 - `perf`: performance improvements; recommends a patch release.
 - `revert`: reverted changes; visible in release notes and eligible for a version bump.
 - `docs`: documentation changes; visible in release notes without affecting the recommended version bump.
-- `style`, `refactor`, `test`, `build`, `ci`, and `chore`: internal maintenance; hidden from release notes and excluded from the recommended version bump unless breaking.
+- `fix(deps)`: updates to dependencies that ship to consumers (runtime npm, Android, and Swift dependencies); listed under "Dependencies" and recommends a patch release.
+- `chore`: maintenance such as development dependency updates (`chore(deps-dev)`); visible in release notes without affecting the recommended version bump.
+- `style`, `refactor`, `test`, `build`, and `ci`: internal maintenance; hidden from release notes and excluded from the recommended version bump unless breaking.
 
 Use scopes such as `ios`, `android`, `web`, `api`, `types`, `deps`, or `security`
 to identify the affected surface. Use `fix(security)` rather than a custom `sec`

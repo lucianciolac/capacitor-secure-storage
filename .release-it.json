@@ -31,6 +31,12 @@
           },
           {
             "type": "fix",
+            "scope": "deps",
+            "section": "Dependencies",
+            "effect": "bump"
+          },
+          {
+            "type": "fix",
             "section": "Bug Fixes",
             "effect": "bump"
           },
@@ -71,7 +77,8 @@
           },
           {
             "type": "chore",
-            "effect": "hidden"
+            "section": "Chores",
+            "effect": "changelog"
           }
         ]
       },
