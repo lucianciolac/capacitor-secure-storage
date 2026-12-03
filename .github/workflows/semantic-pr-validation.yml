@@ -39,6 +39,5 @@ jobs:
             perf
             refactor
             revert
-            sec
-            ui
+            style
             test
